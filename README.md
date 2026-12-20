@@ -94,20 +94,6 @@ python3 agent.py --preview-notification
 
 공식 문서: [Lever](https://github.com/lever/postings-api), [Greenhouse](https://docs.greenhouse.io/job-board.html), [Discord webhook](https://docs.discord.com/developers/resources/webhook), [Gmail 권한](https://developers.google.com/workspace/gmail/api/auth/scopes), [Calendar 권한](https://developers.google.com/workspace/calendar/api/auth).
 
-## 공식 수집처
-
-| 분야 | 조직 | 제공 방식 | 공식 채용 페이지 |
-|---|---|---|---|
-| 모터스포츠 | McLaren Racing | SmartRecruiters | [공식 보드](https://careers.smartrecruiters.com/McLarenRacingLtd1) |
-| 모터스포츠 | Williams Racing | SmartRecruiters | [공식 보드](https://careers.smartrecruiters.com/WilliamsRacing) |
-| 야구 | Boston Red Sox | Lever | [공식 보드](https://jobs.lever.co/redsox) |
-| 야구 | San Francisco Giants | Lever | [공식 보드](https://jobs.lever.co/sfgiants) |
-| 기타 스포츠 | The Athletic | Lever | [공식 보드](https://jobs.lever.co/theathletic) |
-| 기타 스포츠 | Kitman Labs | Lever | [공식 보드](https://jobs.lever.co/kitmanlabs) |
-| 기술 경험 후보 | Palantir | Lever | [공식 보드](https://jobs.lever.co/palantir) |
-
-모든 수집처는 로그인 없이 공개 공고를 읽습니다. `source.domain`을 공식 보드별로 지정해 공고 본문 키워드보다 수집처의 분야를 우선 사용합니다. 수집처에 분야가 없으면 기존 키워드 판별을 사용합니다. SmartRecruiters는 목록을 페이지별로 읽고, 제목·채용 형태·경력 수준에서 후보를 선별한 뒤 상세 본문의 자격 요건을 읽어 최종 필터를 적용합니다. 목록 수준에서 후보가 아닌 공고는 상세 조회를 생략합니다.
-
 ```sh
 python3 verify_sources.py
 ```
